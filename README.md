@@ -1,2 +1,3 @@
-# bem-pulse-card
-A sleek UI component demonstrating advanced BEM modifier structures and smooth CSS animations.
+# BEM Pulse Card
+
+A creative web development experiment built with strict BEM methodology and fluid CSS animations.
